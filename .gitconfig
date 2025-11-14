@@ -1,0 +1,19 @@
+[user]
+	name = Ozbey, Abdulkani (723) (EXT)
+	email = OZBEYAB@tbdir.net
+[http]
+	sslbackend = schannel
+[credential "https://bitbucket-truck.tr152.corpintra.net:44300"]
+	provider = bitbucket
+[core]
+	autocrlf = true
+[difftool "sourcetree"]
+	cmd = "'' "
+[mergetool "sourcetree"]
+	cmd = "'' "
+	trustExitCode = false
+	keepBackup = false
+[credential "helperselector"]
+	selected = <no helper>
+[credential "https://bitbucket.tr152.tbintra.net:44300"]
+	provider = bitbucket
